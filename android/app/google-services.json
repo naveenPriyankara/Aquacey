@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "69794371676",
+    "firebase_url": "https://aquacey-8bc63-default-rtdb.firebaseio.com",
+    "project_id": "aquacey-8bc63",
+    "storage_bucket": "aquacey-8bc63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69794371676:android:7c504139aa0561cef26e99",
+        "android_client_info": {
+          "package_name": "com.example.kkk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "69794371676-mtj0mmkt1bfkmcqpqo4ap8eadoq9l6h6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxfMBkXkHcApGQxrdSVjrkZslsW7XjnTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "69794371676-knp65h86srnm0cpqe0plq79qf37dlb4g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "69794371676-26varvlph11lmgcisgj1koc6821vchso.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vvvv"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
